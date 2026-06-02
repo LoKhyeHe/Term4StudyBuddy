@@ -21,9 +21,8 @@ class AppSidebar extends ConsumerWidget {
 
   static const _baseNavItems = [
     _NavItem('Dashboard', Icons.dashboard_outlined, '/dashboard'),
-    _NavItem('Subjects', Icons.book_outlined, '/subjects'),
+    _NavItem('Study Log', Icons.view_kanban_outlined, '/subjects'),
     _NavItem('Timer', Icons.timer_outlined, '/timer'),
-    _NavItem('Sessions', Icons.list_alt_outlined, '/sessions'),
   ];
 
   @override
